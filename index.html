@@ -1,0 +1,202 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Votre Nom — Développeur &amp; Designer</title>
+<meta name="description" content="Portfolio personnel de Votre Nom : développement web, design UI/UX et projets créatifs.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo">
+      <span class="logo-mark">VN</span>
+      Votre Nom
+    </a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html" class="active">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog.html">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Me contacter</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="container hero">
+    <div class="reveal in">
+      <div class="eyebrow">Disponible pour de nouveaux projets</div>
+      <h1>Salut, je suis <span class="grad-text">Votre Nom</span>.<br>Je conçois et développe des expériences web.</h1>
+      <p class="lead">Développeur & designer full-stack basé quelque part sur cette planète. J'aide les entreprises et les créateurs à transformer leurs idées en produits numériques rapides, soignés et faciles à maintenir.</p>
+      <div class="hero-actions">
+        <a href="portfolio.html" class="btn btn-primary">Voir mes projets</a>
+        <a href="contact.html" class="btn btn-ghost">Me contacter</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b>5+</b><span>ans d'expérience</span></div>
+        <div class="stat"><b>30+</b><span>projets livrés</span></div>
+        <div class="stat"><b>12</b><span>clients satisfaits</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal in">
+      <div class="avatar-frame">
+        <img src="images/avatar.svg" alt="Portrait de Votre Nom (visuel provisoire à remplacer)">
+      </div>
+      <div class="floating-tag tag-1"><span class="dot"></span> Disponible</div>
+      <div class="floating-tag tag-2"><span class="dot"></span> Basé en France</div>
+    </div>
+  </section>
+
+  <!-- LOGOS / TRUST -->
+  <section class="section--tight">
+    <div class="container text-center reveal">
+      <p style="font-size:0.85rem; letter-spacing:0.08em; text-transform:uppercase; color:var(--text-faint);">Technologies avec lesquelles je travaille</p>
+      <div class="tag-list" style="justify-content:center; margin-top:18px;">
+        <span class="tag">HTML / CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">React</span>
+        <span class="tag">Node.js</span>
+        <span class="tag">Figma</span>
+        <span class="tag">Python</span>
+        <span class="tag">Git</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="section" id="services">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Ce que je fais</div>
+        <h2>Des compétences complémentaires pour vos projets</h2>
+        <p>De l'idée au déploiement, je couvre l'ensemble de la chaîne de création d'un produit numérique.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card reveal">
+          <div class="icon-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 4l-6 8 6 8M16 4l6 8-6 8"/></svg>
+          </div>
+          <h3>Développement Web</h3>
+          <p>Sites vitrines, applications web et outils sur mesure, construits avec des technologies modernes et performantes.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <h3>Design UI/UX</h3>
+          <p>Interfaces claires et intuitives, pensées pour l'utilisateur final, du wireframe à la maquette haute-fidélité.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon-badge">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          </div>
+          <h3>Conseil & Stratégie</h3>
+          <p>Audit technique, choix d'architecture et accompagnement pour faire les bons arbitrages dès le départ.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section" style="background:var(--bg-alt);">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="eyebrow">Sélection</div>
+        <h2>Quelques projets récents</h2>
+        <p>Un aperçu de réalisations représentatives — la galerie complète est disponible dans le portfolio.</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/project-1.svg" alt="Aperçu du projet Plateforme SaaS"></div>
+          <div class="project-body">
+            <span class="cat">Développement web</span>
+            <h3>Plateforme SaaS</h3>
+            <p>Refonte complète d'un tableau de bord client, +40% de rapidité perçue.</p>
+            <a href="portfolio.html" class="project-link">Voir le projet →</a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/project-2.svg" alt="Aperçu du projet Application mobile"></div>
+          <div class="project-body">
+            <span class="cat">Application mobile</span>
+            <h3>App de suivi fitness</h3>
+            <p>Application mobile cross-platform avec suivi d'activité en temps réel.</p>
+            <a href="portfolio.html" class="project-link">Voir le projet →</a>
+          </div>
+        </article>
+        <article class="project-card reveal">
+          <div class="project-thumb"><img src="images/project-3.svg" alt="Aperçu du projet Identité de marque"></div>
+          <div class="project-body">
+            <span class="cat">Branding</span>
+            <h3>Identité de marque</h3>
+            <p>Création d'une identité visuelle complète pour une marque lifestyle.</p>
+            <a href="portfolio.html" class="project-link">Voir le projet →</a>
+          </div>
+        </article>
+      </div>
+      <div class="text-center" style="margin-top:40px;">
+        <a href="portfolio.html" class="btn btn-ghost">Voir tous les projets</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section">
+    <div class="container">
+      <div class="cta-band reveal">
+        <div class="eyebrow" style="justify-content:center;">Travaillons ensemble</div>
+        <h2>Une idée de projet en tête ?</h2>
+        <p>Discutons-en autour d'un café virtuel — je réponds généralement sous 24h.</p>
+        <div class="btn-row">
+          <a href="contact.html" class="btn btn-primary">Me contacter</a>
+          <a href="about.html" class="btn btn-ghost">En savoir plus sur moi</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">VN</span>Votre Nom</a>
+        <p style="margin-top:16px; max-width:32ch;">Développeur & designer créant des expériences web rapides, accessibles et soignées.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Réseaux</h4>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter / X</a>
+        <a href="mailto:contact@votrenom.fr">contact@votrenom.fr</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Votre Nom. Tous droits réservés.</span>
+      <span>Conçu &amp; développé avec soin.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

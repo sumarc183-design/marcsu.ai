@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blog — Votre Nom</title>
+<meta name="description" content="Articles et réflexions de Votre Nom sur le développement web, le design et les outils.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark">VN</span>Votre Nom</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Me contacter</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero container reveal in">
+    <div class="eyebrow" style="justify-content:center;">Blog</div>
+    <h1>Notes, retours d'expérience & réflexions</h1>
+    <p class="lead">J'écris ici sur le développement, le design et les outils que j'utilise au quotidien.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-3">
+        <a href="blog-post-1.html" class="project-card reveal" data-category="dev">
+          <div class="project-thumb"><img src="images/blog-1.svg" alt="Illustration de l'article sur la performance web"></div>
+          <div class="project-body post-card">
+            <div class="post-meta"><span>12 juin 2026</span><span>·</span><span>6 min</span></div>
+            <h3>5 leviers simples pour améliorer la performance d'un site</h3>
+            <p class="excerpt">Des optimisations concrètes, faciles à mettre en place, pour un site plus rapide et un meilleur référencement.</p>
+          </div>
+        </a>
+
+        <a href="blog-post-2.html" class="project-card reveal" data-category="design">
+          <div class="project-thumb"><img src="images/blog-2.svg" alt="Illustration de l'article sur l'IA et le design"></div>
+          <div class="project-body post-card">
+            <div class="post-meta"><span>28 avril 2026</span><span>·</span><span>8 min</span></div>
+            <h3>Comment l'IA change (vraiment) le travail des designers</h3>
+            <p class="excerpt">Un regard pragmatique sur les outils d'IA générative dans un flux de travail design.</p>
+          </div>
+        </a>
+
+        <a href="blog-post-3.html" class="project-card reveal" data-category="carriere">
+          <div class="project-thumb"><img src="images/blog-3.svg" alt="Illustration de l'article sur le freelancing"></div>
+          <div class="project-body post-card">
+            <div class="post-meta"><span>2 février 2026</span><span>·</span><span>5 min</span></div>
+            <h3>Ce que j'aurais aimé savoir avant de me lancer en freelance</h3>
+            <p class="excerpt">Retour honnête sur mes débuts en indépendant : erreurs, bonnes surprises et leçons apprises.</p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">VN</span>Votre Nom</a>
+        <p style="margin-top:16px; max-width:32ch;">Développeur & designer créant des expériences web rapides, accessibles et soignées.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Réseaux</h4>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter / X</a>
+        <a href="mailto:contact@votrenom.fr">contact@votrenom.fr</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Votre Nom. Tous droits réservés.</span>
+      <span>Conçu &amp; développé avec soin.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

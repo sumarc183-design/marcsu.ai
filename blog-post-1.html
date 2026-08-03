@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>5 leviers simples pour améliorer la performance d'un site — Blog</title>
+<meta name="description" content="Des optimisations concrètes et faciles à mettre en place pour un site plus rapide.">
+<link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark">VN</span>Votre Nom</a>
+    <nav class="nav-links" id="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="blog.html" class="active">Blog</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-ghost btn-sm">Me contacter</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="article-hero container reveal in">
+    <div class="eyebrow" style="justify-content:center;">Développement</div>
+    <h1 style="max-width:720px; margin:0 auto;">5 leviers simples pour améliorer la performance d'un site</h1>
+    <div class="post-meta"><span>12 juin 2026</span><span>·</span><span>6 min de lecture</span><span>·</span><span>Par Votre Nom</span></div>
+  </section>
+
+  <section class="section--tight">
+    <div class="container article-body reveal in">
+      <div class="article-cover"><img src="images/blog-1.svg" alt="Illustration : dashboard de performance"></div>
+
+      <p>La performance d'un site n'est pas qu'une question de confort : elle influence directement le taux de conversion, le référencement et l'expérience utilisateur. Voici cinq leviers simples, que j'applique systématiquement sur mes projets, pour gagner en rapidité sans tout réécrire.</p>
+
+      <h2>1. Optimiser les images avant tout</h2>
+      <p>Les images représentent souvent la majorité du poids d'une page. Utiliser des formats modernes (WebP, AVIF), redimensionner correctement les fichiers et charger les images hors-écran en différé (<code>loading="lazy"</code>) permet des gains immédiats et mesurables.</p>
+
+      <h2>2. Réduire le JavaScript inutile</h2>
+      <p>Chaque librairie ajoutée a un coût. Avant d'installer une dépendance, je me demande si une solution native ou plus légère suffirait. Le découpage du code (code splitting) évite aussi de charger des fonctionnalités dont l'utilisateur n'a pas besoin immédiatement.</p>
+
+      <h2>3. Mettre en cache intelligemment</h2>
+      <p>Un bon système de cache HTTP, couplé à un CDN, réduit drastiquement les temps de chargement pour les visiteurs récurrents comme pour les nouveaux, en particulier sur des connexions mobiles.</p>
+
+      <blockquote>« La meilleure requête réseau est celle qu'on ne fait jamais. »</blockquote>
+
+      <h2>4. Précharger les ressources critiques</h2>
+      <p>Les balises <code>&lt;link rel="preload"&gt;</code> permettent d'indiquer au navigateur les ressources essentielles (polices, CSS critique) à charger en priorité, réduisant le temps avant affichage utile.</p>
+
+      <h2>5. Mesurer avant et après</h2>
+      <p>Impossible d'améliorer ce qu'on ne mesure pas. Des outils comme Lighthouse, PageSpeed Insights ou WebPageTest donnent une base de référence claire et objective pour prioriser les efforts.</p>
+
+      <h2>En résumé</h2>
+      <ul>
+        <li>Optimiser systématiquement les images</li>
+        <li>Limiter et découper le JavaScript</li>
+        <li>Exploiter le cache et un CDN</li>
+        <li>Précharger les ressources critiques</li>
+        <li>Mesurer régulièrement les résultats</li>
+      </ul>
+      <p>Ces cinq réflexes, appliqués de façon disciplinée, suffisent souvent à transformer un site lent en un site rapide et agréable à utiliser — sans réécriture complète du projet.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container text-center">
+      <a href="blog.html" class="btn btn-ghost">← Retour au blog</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <a href="index.html" class="logo"><span class="logo-mark">VN</span>Votre Nom</a>
+        <p style="margin-top:16px; max-width:32ch;">Développeur & designer créant des expériences web rapides, accessibles et soignées.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <a href="index.html">Accueil</a>
+        <a href="about.html">À propos</a>
+        <a href="portfolio.html">Portfolio</a>
+        <a href="blog.html">Blog</a>
+        <a href="contact.html">Contact</a>
+      </div>
+      <div>
+        <h4>Réseaux</h4>
+        <a href="#">LinkedIn</a>
+        <a href="#">GitHub</a>
+        <a href="#">Twitter / X</a>
+        <a href="mailto:contact@votrenom.fr">contact@votrenom.fr</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Votre Nom. Tous droits réservés.</span>
+      <span>Conçu &amp; développé avec soin.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>

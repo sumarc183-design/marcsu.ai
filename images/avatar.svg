@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#131c31"/>
+      <stop offset="1" stop-color="#0a0e17"/>
+    </linearGradient>
+    <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#4fa3ff"/>
+      <stop offset="1" stop-color="#7c6cff"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
+    </pattern>
+  </defs>
+  <rect width="320" height="320" fill="url(#bg)"/>
+  <rect width="320" height="320" fill="url(#grid)"/>
+  <circle cx="160" cy="160" r="118" fill="none" stroke="url(#ring)" stroke-width="2" stroke-dasharray="4 10" opacity="0.5"/>
+  <circle cx="160" cy="130" r="46" fill="url(#ring)" opacity="0.9"/>
+  <path d="M70 268c8-56 46-88 90-88s82 32 90 88" fill="url(#ring)" opacity="0.9"/>
+  <rect x="0" y="0" width="320" height="320" fill="none" stroke="#23304d" stroke-width="2"/>
+</svg>
