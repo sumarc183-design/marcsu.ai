@@ -3,10 +3,14 @@ const navToggle = document.querySelector(".nav-toggle");
 const navLinks = document.querySelector(".nav-links");
 if (navToggle && navLinks) {
   navToggle.addEventListener("click", () => {
-    navLinks.classList.toggle("open");
+    const isOpen = navLinks.classList.toggle("open");
+    navToggle.setAttribute("aria-expanded", String(isOpen));
   });
   navLinks.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => navLinks.classList.remove("open"));
+    link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      navToggle.setAttribute("aria-expanded", "false");
+    });
   });
 }
 
@@ -24,19 +28,6 @@ if (filterButtons.length) {
         card.style.display = match ? "" : "none";
       });
     });
-  });
-}
-
-// Contact form (client-side only demo — replace with a real backend or a
-// service like Formspree/Netlify Forms before going live)
-const contactForm = document.getElementById("contact-form");
-if (contactForm) {
-  contactForm.addEventListener("submit", (e) => {
-    e.preventDefault();
-    const status = document.getElementById("form-status");
-    status.textContent = "Merci ! Votre message a bien été pris en compte (démo — branchez un vrai service d'envoi).";
-    status.classList.add("show", "ok");
-    contactForm.reset();
   });
 }
 
