@@ -20,8 +20,12 @@ const projectCards = document.querySelectorAll("[data-category]");
 if (filterButtons.length) {
   filterButtons.forEach((btn) => {
     btn.addEventListener("click", () => {
-      filterButtons.forEach((b) => b.classList.remove("active"));
+      filterButtons.forEach((b) => {
+        b.classList.remove("active");
+        b.setAttribute("aria-pressed", "false");
+      });
       btn.classList.add("active");
+      btn.setAttribute("aria-pressed", "true");
       const filter = btn.dataset.filter;
       projectCards.forEach((card) => {
         const match = filter === "all" || card.dataset.category === filter;

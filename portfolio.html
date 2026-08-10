@@ -26,7 +26,7 @@
       <a href="contact.html">Contact</a>
     </nav>
     <div class="nav-cta">
-      <a href="files/CV_data_Marc_Su.pdf" class="btn btn-ghost btn-sm" target="_blank" rel="noreferrer">Voir le CV</a>
+      <a href="files/CV_data_Marc_Su.pdf" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Voir le CV</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
       </button>
@@ -43,14 +43,14 @@
   <section class="section">
     <div class="container">
       <div class="filter-bar reveal in" aria-label="Filtrer les projets">
-        <button class="filter-btn active" data-filter="all">Tous</button>
-        <button class="filter-btn" data-filter="ml">ML &amp; IA</button>
-        <button class="filter-btn" data-filter="data">Data</button>
-        <button class="filter-btn" data-filter="math">Maths &amp; finance</button>
+        <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; IA</button>
+        <button class="filter-btn" data-filter="data" aria-pressed="false">Data</button>
+        <button class="filter-btn" data-filter="math" aria-pressed="false">Maths &amp; finance</button>
       </div>
       <div class="grid grid-3">
         <article class="project-card reveal" data-category="ml">
-          <div class="project-thumb"><img src="images/fraudscope-ai.png" alt="Rapport de risque FraudScope AI" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/fraudscope-ai.png" alt="Rapport de risque FraudScope AI" loading="lazy" width="860" height="841"></div>
           <div class="project-body">
             <span class="cat">ML · RAG · MLOps</span>
             <h3>FraudScope AI</h3>
@@ -60,12 +60,12 @@
               <p><strong>Preuve</strong> Tests, benchmark modèles, MLflow SQLite et démonstration offline.</p>
             </div>
             <div class="tag-list"><span class="tag">XGBoost</span><span class="tag">MLflow</span><span class="tag">LangGraph</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/fraudscope-ai" class="project-link" target="_blank" rel="noreferrer">Code source →</a><a href="blog-post-1.html" class="project-link muted">Note technique →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/fraudscope-ai" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-1.html" class="project-link muted">Note technique →</a></div>
           </div>
         </article>
 
         <article class="project-card reveal" data-category="data">
-          <div class="project-thumb"><img src="images/govprocure-ai.png" alt="Dashboard de recherche GovProcure AI" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/govprocure-ai.png" alt="Dashboard de recherche GovProcure AI" loading="lazy" width="1767" height="876"></div>
           <div class="project-body">
             <span class="cat">Open data · Recherche</span>
             <h3>GovProcure AI</h3>
@@ -75,12 +75,12 @@
               <p><strong>Preuve</strong> 3,14 M de lignes DECP, dashboard, tests et documentation des limites.</p>
             </div>
             <div class="tag-list"><span class="tag">Pandas</span><span class="tag">FAISS</span><span class="tag">Streamlit</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/govprocure-ai" class="project-link" target="_blank" rel="noreferrer">Code source →</a><a href="blog-post-3.html" class="project-link muted">Note technique →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/govprocure-ai" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-3.html" class="project-link muted">Note technique →</a></div>
           </div>
         </article>
 
         <article class="project-card reveal" data-category="ml">
-          <div class="project-thumb"><img src="images/deep-learning-nlp.png" alt="Comparaison BoW et CamemBERT" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/deep-learning-nlp.png" alt="Comparaison BoW et CamemBERT" loading="lazy" width="1649" height="720"></div>
           <div class="project-body">
             <span class="cat">Deep learning · NLP</span>
             <h3>Deep Learning NLP Journey</h3>
@@ -90,12 +90,12 @@
               <p><strong>Preuve</strong> Évaluations reproductibles, métriques RAG et interface offline sans clé API.</p>
             </div>
             <div class="tag-list"><span class="tag">PyTorch</span><span class="tag">CamemBERT</span><span class="tag">FAISS</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/deep-learning-nlp-journey" class="project-link" target="_blank" rel="noreferrer">Code source →</a><a href="blog-post-2.html" class="project-link muted">Note technique →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/deep-learning-nlp-journey" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-2.html" class="project-link muted">Note technique →</a></div>
           </div>
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/portfolio-optimization.jpg" alt="Visualisation de données financières" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/portfolio-optimization.jpg" alt="Visualisation de données financières" loading="lazy" width="1600" height="900"></div>
           <div class="project-body">
             <span class="cat">Finance quantitative</span>
             <h3>Optimisation moyenne-variance</h3>
@@ -105,12 +105,12 @@
               <p><strong>Preuve</strong> Comparaison numérique des méthodes et résultats reproductibles en Python.</p>
             </div>
             <div class="tag-list"><span class="tag">Python</span><span class="tag">Optimisation</span><span class="tag">Markowitz</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/mean_variance_portfolio_optimization" class="project-link" target="_blank" rel="noreferrer">Voir le projet →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/mean_variance_portfolio_optimization" class="project-link" target="_blank" rel="noopener noreferrer">Voir le projet →</a></div>
           </div>
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/epidemic-modeling.png" alt="Courbes du modèle épidémique SIR" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/epidemic-modeling.png" alt="Courbes du modèle épidémique SIR" loading="lazy" width="1600" height="928"></div>
           <div class="project-body">
             <span class="cat">Modélisation</span>
             <h3>Propagation épidémique</h3>
@@ -120,12 +120,12 @@
               <p><strong>Preuve</strong> Analyse de paramètres, visualisations et explication mathématique.</p>
             </div>
             <div class="tag-list"><span class="tag">EDO</span><span class="tag">Simulation</span><span class="tag">Python</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/epidemic_spread_modeling" class="project-link" target="_blank" rel="noreferrer">Voir le projet →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/epidemic_spread_modeling" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="epidemic-modeling.html" class="project-link muted">Note technique →</a></div>
           </div>
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/percolation.png" alt="Exemples de percolation sur une grille" loading="lazy"></div>
+          <div class="project-thumb"><img src="images/percolation.png" alt="Exemples de percolation sur une grille" loading="lazy" width="1667" height="573"></div>
           <div class="project-body">
             <span class="cat">Probabilités · Monte Carlo</span>
             <h3>Percolation par arêtes</h3>
@@ -135,7 +135,7 @@
               <p><strong>Preuve</strong> Résultats numériques, dualité planaire et rapport LaTeX.</p>
             </div>
             <div class="tag-list"><span class="tag">Monte Carlo</span><span class="tag">Graphes</span><span class="tag">LaTeX</span></div>
-            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/percolation_project" class="project-link" target="_blank" rel="noreferrer">Voir le projet →</a></div>
+            <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/percolation_project" class="project-link" target="_blank" rel="noopener noreferrer">Voir le projet →</a></div>
           </div>
         </article>
       </div>
@@ -163,7 +163,7 @@
         <div class="eyebrow">GitHub</div>
         <h2>Historique, tests et documentation</h2>
         <p>Les dépôts publics montrent le chemin complet : décisions, limites, commandes reproductibles et CI.</p>
-        <div class="btn-row"><a href="https://github.com/sumarc183-design" class="btn btn-primary" target="_blank" rel="noreferrer">Voir mon GitHub</a><a href="contact.html" class="btn btn-ghost">Discuter d'un projet</a></div>
+        <div class="btn-row"><a href="https://github.com/sumarc183-design" class="btn btn-primary" target="_blank" rel="noopener noreferrer">Voir mon GitHub</a><a href="contact.html" class="btn btn-ghost">Discuter d'un projet</a></div>
       </div>
     </div>
   </section>
@@ -173,7 +173,7 @@
     <div class="footer-grid">
       <div><a href="index.html" class="logo"><span class="logo-mark">MS</span>Marc Su</a><p class="footer-summary">Data Scientist / ML Engineer, mathématiques appliquées, ML et systèmes IA.</p></div>
       <div><h4>Navigation</h4><a href="about.html">À propos</a><a href="portfolio.html">Projets</a><a href="blog.html">Notes</a><a href="contact.html">Contact</a></div>
-      <div><h4>Liens</h4><a href="https://www.linkedin.com/in/marc-su-698830400" target="_blank" rel="noreferrer">LinkedIn</a><a href="https://github.com/sumarc183-design" target="_blank" rel="noreferrer">GitHub</a><a href="files/CV_data_Marc_Su.pdf" target="_blank" rel="noreferrer">CV Data</a></div>
+      <div><h4>Liens</h4><a href="https://www.linkedin.com/in/marc-su-698830400" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/sumarc183-design" target="_blank" rel="noopener noreferrer">GitHub</a><a href="files/CV_data_Marc_Su.pdf" target="_blank" rel="noopener noreferrer">CV Data</a></div>
     </div>
     <div class="footer-bottom"><span>© <span id="year"></span> Marc Su. Tous droits réservés.</span><span>Portfolio personnel.</span></div>
   </div>
