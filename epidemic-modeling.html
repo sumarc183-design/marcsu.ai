@@ -1,30 +1,103 @@
-<!doctype html><html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Modéliser une épidémie : SIR, CUIR et VSIRS | Marc Su</title><meta name="description" content="TER de mathématiques appliquées sur la modélisation d'une épidémie avec les modèles SIR, CUIR et VSIRS, résolus par schéma d'Euler explicite."><link rel="canonical" href="https://marcsu.ai/epidemic-modeling.html"><meta property="og:title" content="Modéliser une épidémie : SIR, CUIR et VSIRS | Marc Su"><meta property="og:description" content="TER de mathématiques appliquées sur la modélisation d'une épidémie avec les modèles SIR, CUIR et VSIRS, résolus par schéma d'Euler explicite."><meta property="og:image" content="https://marcsu.ai/images/epidemic-modeling.png"><meta property="og:url" content="https://marcsu.ai/epidemic-modeling.html"><meta property="og:type" content="article"><link rel="icon" type="image/svg+xml" href="images/favicon.svg"><link rel="stylesheet" href="css/style.css"></head><body>
-<header class="site-header"><div class="container"><a href="index.html" class="logo"><span class="logo-mark">MS</span>Marc Su</a><nav class="nav-links" id="nav-links" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="about.html">À propos</a><a href="portfolio.html" class="active">Projets</a><a href="blog.html">Notes</a><a href="contact.html">Contact</a></nav><div class="nav-cta"><a href="files/CV_data_Marc_Su.pdf" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Voir le CV</a><button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button></div></div></header>
-<main><article><header class="article-hero container"><div class="post-meta"><span>2024 – 2025</span><span>TER Master 1 MAEF</span><span>8 min</span></div><h1>Modéliser une épidémie : SIR, CUIR et VSIRS</h1><p class="lead">Un travail d'étude et de recherche en mathématiques appliquées : décrire la propagation d'une épidémie par équations différentielles, puis complexifier le modèle sans perdre la possibilité de le démontrer.</p></header><div class="article-body section"><div class="article-cover"><img src="images/epidemic-modeling.png" alt="Courbes du modèle épidémique SIR" width="1600" height="928"></div>
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modéliser une épidémie : SIR, CUIR et VSIRS | Marc Su</title>
+  <meta name="description" content="TER de mathématiques appliquées sur la modélisation d'une épidémie avec les modèles SIR, CUIR et VSIRS, résolus par schéma d'Euler explicite.">
+  <link rel="canonical" href="https://marcsu.ai/epidemic-modeling.html">
+  <meta property="og:title" content="Modéliser une épidémie : SIR, CUIR et VSIRS | Marc Su">
+  <meta property="og:description" content="TER de mathématiques appliquées sur la modélisation d'une épidémie avec les modèles SIR, CUIR et VSIRS, résolus par schéma d'Euler explicite.">
+  <meta property="og:image" content="https://marcsu.ai/images/epidemic-modeling.png">
+  <meta property="og:url" content="https://marcsu.ai/epidemic-modeling.html">
+  <meta property="og:type" content="article">
+  <link rel="icon" type="image/svg+xml" href="images/favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Modéliser une épidémie : SIR, CUIR et VSIRS",
+    "description": "TER de mathématiques appliquées sur la modélisation d'une épidémie avec les modèles SIR, CUIR et VSIRS, résolus par schéma d'Euler explicite.",
+    "image": "https://marcsu.ai/images/epidemic-modeling.png",
+    "author": { "@type": "Person", "name": "Marc Su", "url": "https://marcsu.ai/" },
+    "datePublished": "2026-08-10",
+    "mainEntityOfPage": "https://marcsu.ai/epidemic-modeling.html"
+  }
+  </script>
+</head>
+<body>
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="logo"><span class="logo-mark">MS</span>Marc Su</a>
+    <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="portfolio.html" class="active">Projets</a>
+      <a href="blog.html">Notes</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="files/CV_data_Marc_Su.pdf" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Voir le CV</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
 
-<h2>Le contexte</h2><p>Ce TER a été réalisé en Master 1 MAEF (Mathématiques Appliquées à l'Économie et la Finance) à l'Université Paris 1 Panthéon-Sorbonne, sous la direction de Fabien Navarro. L'objectif : comprendre comment un modèle mathématique simple permet d'étudier la propagation d'une maladie infectieuse, puis d'évaluer ce que gagnent (et perdent) des extensions plus réalistes.</p>
-<p>L'approche retenue est déterministe : la population est répartie en compartiments (susceptibles, infectés, rétablis...) dont l'évolution est régie par un système d'équations différentielles ordinaires, résolu numériquement par le schéma d'Euler explicite <code>y[n+1] = y[n] + dt · f(y[n])</code>. Trois modèles sont étudiés et comparés : SIR, puis deux extensions, CUIR et VSIRS.</p>
+<main>
+  <article>
+    <header class="article-hero container">
+      <div class="post-meta"><span>2024 – 2025</span><span>TER Master 1 MAEF</span><span>8 min</span></div>
+      <h1>Modéliser une épidémie : SIR, CUIR et VSIRS</h1>
+      <p class="lead">Un travail d'étude et de recherche en mathématiques appliquées : décrire la propagation d'une épidémie par équations différentielles, puis complexifier le modèle sans perdre la possibilité de le démontrer.</p>
+    </header>
+    <div class="article-body section">
+      <div class="article-cover"><img src="images/epidemic-modeling.png" alt="Courbes du modèle épidémique SIR" width="1600" height="928"></div>
 
-<h2>Le modèle SIR</h2><p>Le modèle de base (Kermack &amp; McKendrick, 1927) divise la population en trois compartiments : Susceptibles (S), Infectés (I) et Rétablis (R), avec un taux de transmission β et un taux de guérison γ :</p>
-<p><code>dS/dt = -βSI</code> · <code>dI/dt = βSI - γI</code> · <code>dR/dt = γI</code></p>
-<p>Le rapport démontre l'existence et l'unicité de la solution (Cauchy-Lipschitz), sa positivité et sa bornitude, puis établit le <strong>taux de reproduction de base</strong> R0 = βS0/γ et le <strong>théorème du seuil</strong> : si R0 ≤ 1 l'épidémie régresse dès le début ; si R0 &gt; 1, elle croît tant que S(t) &gt; S0/R0. On en déduit le <strong>taux d'immunité collective</strong> : à partir d'une fraction (1 − 1/R0) de la population immunisée, l'épidémie décroît.</p>
-<div class="article-cover"><img src="images/epidemic-sir-beta.png" alt="Effet du taux de transmission β sur le modèle SIR" width="1600" height="928" loading="lazy"></div>
-<p>Sur les simulations, augmenter β accélère et amplifie nettement le pic épidémique : à population fixée, le nombre maximal d'infectés passe de 50 millions à 80 millions quand β passe de 10⁻⁶ à 10⁻².</p>
+      <h2>Le contexte</h2>
+      <p>Ce TER a été réalisé en Master 1 MAEF (Mathématiques Appliquées à l'Économie et la Finance) à l'Université Paris 1 Panthéon-Sorbonne, sous la direction de Fabien Navarro. L'objectif : comprendre comment un modèle mathématique simple permet d'étudier la propagation d'une maladie infectieuse, puis d'évaluer ce que gagnent (et perdent) des extensions plus réalistes.</p>
+      <p>L'approche retenue est déterministe : la population est répartie en compartiments (susceptibles, infectés, rétablis...) dont l'évolution est régie par un système d'équations différentielles ordinaires, résolu numériquement par le schéma d'Euler explicite <code>y[n+1] = y[n] + dt · f(y[n])</code>. Trois modèles sont étudiés et comparés : SIR, puis deux extensions, CUIR et VSIRS.</p>
 
-<h2>Le modèle CUIR : effet du confinement</h2><p>Cette extension scinde les susceptibles en deux groupes : Confinés (C) et Non confinés (U), avec des taux de transmission distincts βc &lt; βu :</p>
-<p><code>dC/dt = -βc·I·C</code> · <code>dU/dt = -βu·I·U</code> · <code>dI/dt = βc·I·C + βu·I·U - γI</code></p>
-<div class="article-cover"><img src="images/epidemic-cuir-confinement.png" alt="Effet de la répartition confinés / non confinés sur le pic épidémique" width="1600" height="928" loading="lazy"></div>
-<p>Plus la part de population confinée est grande, plus le pic d'infection est bas : le confinement réduit mécaniquement l'exposition, sans l'annuler. La limite du modèle est qu'il traite le confinement comme un état permanent, ce qui ne correspond pas à des mesures qui se lèvent avec le temps.</p>
+      <h2>Le modèle SIR</h2>
+      <p>Le modèle de base (Kermack &amp; McKendrick, 1927) divise la population en trois compartiments : Susceptibles (S), Infectés (I) et Rétablis (R), avec un taux de transmission β et un taux de guérison γ :</p>
+      <p><code>dS/dt = -βSI</code> · <code>dI/dt = βSI - γI</code> · <code>dR/dt = γI</code></p>
+      <p>Le rapport démontre l'existence et l'unicité de la solution (Cauchy-Lipschitz), sa positivité et sa bornitude, puis établit le <strong>taux de reproduction de base</strong> R0 = βS0/γ et le <strong>théorème du seuil</strong> : si R0 ≤ 1 l'épidémie régresse dès le début ; si R0 &gt; 1, elle croît tant que S(t) &gt; S0/R0. On en déduit le <strong>taux d'immunité collective</strong> : à partir d'une fraction (1 − 1/R0) de la population immunisée, l'épidémie décroît.</p>
+      <div class="article-cover"><img src="images/epidemic-sir-beta.png" alt="Effet du taux de transmission β sur le modèle SIR" width="1600" height="928" loading="lazy"></div>
+      <p>Sur les simulations, augmenter β accélère et amplifie nettement le pic épidémique : à population fixée, le nombre maximal d'infectés passe de 50 millions à 80 millions quand β passe de 10⁻⁶ à 10⁻².</p>
 
-<h2>Le modèle VSIRS : vaccination et perte d'immunité</h2><p>La seconde extension ajoute un compartiment Vaccinés (V) avec un taux de vaccination κ, et referme la boucle en permettant aux rétablis de redevenir susceptibles avec un taux α (perte d'immunité) :</p>
-<p><code>dV/dt = κS</code> · <code>dS/dt = -κS - βIS + αR</code> · <code>dI/dt = βIS - γI</code> · <code>dR/dt = γI - αR</code></p>
-<div class="article-cover"><img src="images/epidemic-vsirs-kappa.png" alt="Effet du taux de vaccination κ sur le modèle VSIRS" width="1600" height="928" loading="lazy"></div>
-<p>Augmenter κ réduit fortement Imax (de 50 à 8 millions d'infectés sur les scénarios testés) et accélère la montée du compartiment vacciné. Contrairement au SIR, la fonction S n'est plus strictement décroissante : la boucle R → S produit des <strong>oscillations amorties</strong>, visibles sur les simulations à long terme, et le nombre d'infectés peut changer plusieurs fois de sens de variation avant de s'éteindre.</p>
+      <h2>Le modèle CUIR : effet du confinement</h2>
+      <p>Cette extension scinde les susceptibles en deux groupes : Confinés (C) et Non confinés (U), avec des taux de transmission distincts βc &lt; βu :</p>
+      <p><code>dC/dt = -βc·I·C</code> · <code>dU/dt = -βu·I·U</code> · <code>dI/dt = βc·I·C + βu·I·U - γI</code></p>
+      <div class="article-cover"><img src="images/epidemic-cuir-confinement.png" alt="Effet de la répartition confinés / non confinés sur le pic épidémique" width="1600" height="928" loading="lazy"></div>
+      <p>Plus la part de population confinée est grande, plus le pic d'infection est bas : le confinement réduit mécaniquement l'exposition, sans l'annuler. La limite du modèle est qu'il traite le confinement comme un état permanent, ce qui ne correspond pas à des mesures qui se lèvent avec le temps.</p>
 
-<h2>Ce que la comparaison montre</h2><p>Le SIR pose les bases mais ignore confinement et vaccination. Le CUIR capture l'effet du confinement mais le traite comme permanent. Le VSIRS se rapproche le plus de la réalité en modélisant vaccination et perte d'immunité, mais suppose une protection vaccinale uniforme et ne modélise que la couverture vaccinale, pas son efficacité.</p>
-<blockquote>Un modèle accepte n'importe quelle entrée : les mathématiques servent ici à tester la structure du modèle avant d'y injecter des données réelles, pas à remplacer la donnée.</blockquote>
+      <h2>Le modèle VSIRS : vaccination et perte d'immunité</h2>
+      <p>La seconde extension ajoute un compartiment Vaccinés (V) avec un taux de vaccination κ, et referme la boucle en permettant aux rétablis de redevenir susceptibles avec un taux α (perte d'immunité) :</p>
+      <p><code>dV/dt = κS</code> · <code>dS/dt = -κS - βIS + αR</code> · <code>dI/dt = βIS - γI</code> · <code>dR/dt = γI - αR</code></p>
+      <div class="article-cover"><img src="images/epidemic-vsirs-kappa.png" alt="Effet du taux de vaccination κ sur le modèle VSIRS" width="1600" height="928" loading="lazy"></div>
+      <p>Augmenter κ réduit fortement Imax (de 50 à 8 millions d'infectés sur les scénarios testés) et accélère la montée du compartiment vacciné. Contrairement au SIR, la fonction S n'est plus strictement décroissante : la boucle R → S produit des <strong>oscillations amorties</strong>, visibles sur les simulations à long terme, et le nombre d'infectés peut changer plusieurs fois de sens de variation avant de s'éteindre.</p>
 
-<h2>Les limites assumées</h2><p>Le rapport les énonce explicitement : population constante (ni naissances ni décès naturels), absence de structuration par âge ou par contact social, et efficacité vaccinale non modélisée (seule la couverture l'est). Ces choix simplifient la démonstration mathématique mais limitent la portée du modèle à un horizon de temps court, sur une population figée.</p>
+      <h2>Ce que la comparaison montre</h2>
+      <p>Le SIR pose les bases mais ignore confinement et vaccination. Le CUIR capture l'effet du confinement mais le traite comme permanent. Le VSIRS se rapproche le plus de la réalité en modélisant vaccination et perte d'immunité, mais suppose une protection vaccinale uniforme et ne modélise que la couverture vaccinale, pas son efficacité.</p>
+      <blockquote>Un modèle accepte n'importe quelle entrée : les mathématiques servent ici à tester la structure du modèle avant d'y injecter des données réelles, pas à remplacer la donnée.</blockquote>
 
-<p><a class="project-link" href="https://github.com/sumarc183-design/portfolio-projects/tree/main/epidemic_spread_modeling" target="_blank" rel="noopener noreferrer">Voir le code et le rapport complet sur GitHub →</a></p></div></article></main>
-<footer class="site-footer"><div class="container"><div class="footer-bottom"><span>© <span id="year"></span> Marc Su.</span><a href="portfolio.html">Retour aux projets</a></div></div></footer><script src="js/script.js"></script></body></html>
+      <h2>Les limites assumées</h2>
+      <p>Le rapport les énonce explicitement : population constante (ni naissances ni décès naturels), absence de structuration par âge ou par contact social, et efficacité vaccinale non modélisée (seule la couverture l'est). Ces choix simplifient la démonstration mathématique mais limitent la portée du modèle à un horizon de temps court, sur une population figée.</p>
+
+      <p><a class="project-link" href="https://github.com/sumarc183-design/portfolio-projects/tree/main/epidemic_spread_modeling" target="_blank" rel="noopener noreferrer">Voir le code et le rapport complet sur GitHub →</a></p>
+    </div>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-bottom"><span>© <span id="year"></span> Marc Su.</span><a href="portfolio.html">Retour aux projets</a></div>
+  </div>
+</footer>
+<script src="js/script.js"></script>
+</body>
+</html>

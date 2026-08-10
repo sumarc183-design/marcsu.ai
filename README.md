@@ -1,6 +1,6 @@
 # marcsu.ai
 
-Second portfolio statique de Marc Su, Data Scientist / ML Engineer.
+Portfolio personnel statique de Marc Su, Data Scientist / ML Engineer.
 
 ## Contenu
 
