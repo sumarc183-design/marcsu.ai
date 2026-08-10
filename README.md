@@ -25,7 +25,7 @@ Puis ouvrir `http://localhost:8000`.
 Dans `Settings > Pages`, choisir `Deploy from a branch`, branche `main`,
 dossier `/ (root)`.
 
-URL par défaut : `https://sumarc183-design.github.io/marcsu.ai/`.
+URL par défaut : `https://marcsu.ai/`.
 
 ## Données et droits
 
