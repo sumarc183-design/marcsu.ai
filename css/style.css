@@ -422,6 +422,40 @@ body::before {
 .project-body .cat { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
 .project-body h3 { margin: 8px 0 6px; font-size: 1.1rem; }
 .project-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--accent); margin-top: 14px; }
+.case-points {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+}
+.case-points p {
+  margin: 0;
+  padding: 10px 12px;
+  border-left: 2px solid var(--border);
+  background: rgba(16, 20, 20, 0.38);
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+.case-points strong {
+  display: block;
+  margin-bottom: 2px;
+  color: var(--accent-2);
+  font-family: var(--mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+}
+.project-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  align-items: center;
+}
+.project-link.muted {
+  color: var(--text-muted);
+}
+.project-link.muted:hover {
+  color: var(--accent);
+}
 
 .filter-bar { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-bottom: 40px; }
 .filter-btn {
