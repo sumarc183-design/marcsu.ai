@@ -5,16 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Projets data &amp; ML | Marc Su</title>
   <meta name="description" content="Projets de Marc Su en machine learning, RAG, open data, finance quantitative et modélisation mathématique : problème, solution, preuve et code source.">
-  <link rel="canonical" href="https://marcsu.ai/portfolio.html">
+  <link rel="canonical" href="https://sumarc183-design.github.io/marcsu.ai/portfolio.html">
   <meta property="og:title" content="Projets data &amp; ML | Marc Su">
   <meta property="og:description" content="Six projets présentés par problème, solution, preuve et code source.">
-  <meta property="og:image" content="https://marcsu.ai/images/govprocure-ai.png">
-  <meta property="og:url" content="https://marcsu.ai/portfolio.html">
+  <meta property="og:image" content="https://sumarc183-design.github.io/marcsu.ai/images/govprocure-ai.png">
+  <meta property="og:url" content="https://sumarc183-design.github.io/marcsu.ai/portfolio.html">
   <meta property="og:type" content="website">
   <meta name="theme-color" content="#101414">
   <meta name="color-scheme" content="dark">
   <link rel="icon" type="image/svg+xml" href="images/favicon.svg"><link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32.png"><link rel="apple-touch-icon" href="images/apple-touch-icon.png">
   <link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
 <a href="#main" class="skip-link">Aller au contenu</a>
@@ -27,7 +28,7 @@
       <a href="portfolio.html" class="active">Projets</a>
       <a href="blog.html">Notes</a>
       <a href="contact.html">Contact</a>
-    </nav>
+    <a href="files/CV_data_Marc_Su.pdf" class="nav-cv" target="_blank" rel="noopener noreferrer">Voir le CV</a></nav>
     <div class="nav-cta">
       <a href="files/CV_data_Marc_Su.pdf" class="btn btn-ghost btn-sm" target="_blank" rel="noopener noreferrer">Voir le CV</a>
       <button class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
@@ -45,15 +46,16 @@
 
   <section class="section">
     <div class="container">
-      <div class="filter-bar reveal in" aria-label="Filtrer les projets">
+      <div class="filter-bar reveal in" role="group" aria-label="Filtrer les projets">
         <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
         <button class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; IA</button>
         <button class="filter-btn" data-filter="data" aria-pressed="false">Data</button>
         <button class="filter-btn" data-filter="math" aria-pressed="false">Maths &amp; finance</button>
       </div>
+      <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
       <div class="grid grid-3">
         <article class="project-card reveal" data-category="ml">
-          <div class="project-thumb"><img src="images/fraudscope-ai.png" alt="Rapport de risque FraudScope AI" loading="lazy" width="860" height="841"></div>
+          <div class="project-thumb"><img decoding="async" src="images/fraudscope-ai.webp" alt="Rapport de risque FraudScope AI" loading="lazy" width="860" height="841"></div>
           <div class="project-body">
             <span class="cat">ML · RAG · MLOps</span>
             <h3>FraudScope AI</h3>
@@ -68,7 +70,7 @@
         </article>
 
         <article class="project-card reveal" data-category="data">
-          <div class="project-thumb"><img src="images/govprocure-ai.png" alt="Dashboard de recherche GovProcure AI" loading="lazy" width="1767" height="876"></div>
+          <div class="project-thumb"><img decoding="async" src="images/govprocure-ai.webp" alt="Dashboard de recherche GovProcure AI" loading="lazy" width="1200" height="595"></div>
           <div class="project-body">
             <span class="cat">Open data · Recherche</span>
             <h3>GovProcure AI</h3>
@@ -83,7 +85,7 @@
         </article>
 
         <article class="project-card reveal" data-category="ml">
-          <div class="project-thumb"><img src="images/deep-learning-nlp.png" alt="Comparaison BoW et CamemBERT" loading="lazy" width="1649" height="720"></div>
+          <div class="project-thumb"><img decoding="async" src="images/deep-learning-nlp.webp" alt="Comparaison BoW et CamemBERT" loading="lazy" width="1200" height="524"></div>
           <div class="project-body">
             <span class="cat">Deep learning · NLP</span>
             <h3>Deep Learning NLP Journey</h3>
@@ -98,7 +100,7 @@
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/portfolio-optimization.jpg" alt="Visualisation de données financières" loading="lazy" width="1600" height="900"></div>
+          <div class="project-thumb"><img decoding="async" src="images/portfolio-optimization.webp" alt="Visualisation de données financières" loading="lazy" width="1200" height="675"></div>
           <div class="project-body">
             <span class="cat">Finance quantitative</span>
             <h3>Optimisation moyenne-variance</h3>
@@ -113,7 +115,7 @@
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/epidemic-modeling.png" alt="Courbes du modèle épidémique SIR" loading="lazy" width="1600" height="928"></div>
+          <div class="project-thumb"><img decoding="async" src="images/epidemic-modeling.webp" alt="Courbes du modèle épidémique SIR" loading="lazy" width="1200" height="696"></div>
           <div class="project-body">
             <span class="cat">Modélisation</span>
             <h3>Propagation épidémique</h3>
@@ -128,7 +130,7 @@
         </article>
 
         <article class="project-card reveal" data-category="math">
-          <div class="project-thumb"><img src="images/percolation.png" alt="Exemples de percolation sur une grille" loading="lazy" width="1667" height="573"></div>
+          <div class="project-thumb"><img decoding="async" src="images/percolation.webp" alt="Exemples de percolation sur une grille" loading="lazy" width="1200" height="412"></div>
           <div class="project-body">
             <span class="cat">Probabilités · Monte Carlo</span>
             <h3>Percolation par arêtes</h3>

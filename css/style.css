@@ -9,7 +9,7 @@
   --border: #35443f;
   --text: #f0f4f1;
   --text-muted: #aab8b3;
-  --text-faint: #71827c;
+  --text-faint: #7f918a;
   --accent: #48d6a2;
   --accent-2: #f0b84b;
   --accent-3: #6aa7ff;
@@ -27,7 +27,9 @@
    Reset
    ========================================================================== */
 * , *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+}
 body {
   margin: 0;
   background: var(--bg);
@@ -200,6 +202,7 @@ body::before {
   background: var(--accent);
 }
 .nav-cta { display: flex; align-items: center; gap: 14px; }
+.nav-links a.nav-cv { display: none; }
 .nav-toggle {
   display: none;
   width: 44px;
@@ -232,6 +235,7 @@ body::before {
   .nav-links a.active::after { display: none; }
   .nav-toggle { display: flex; }
   .nav-cta .btn-ghost { display: none; }
+  .nav-links a.nav-cv { display: block; color: var(--accent); font-weight: 600; }
 }
 
 /* ==========================================================================
@@ -483,7 +487,7 @@ body::before {
   transition: all 0.15s ease;
 }
 .filter-btn:hover { color: var(--text); }
-.filter-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.filter-btn.active { background: var(--accent); border-color: var(--accent); color: #07120e; }
 
 /* Timeline (About page) */
 .timeline { border-left: 2px solid var(--border); padding-left: 32px; display: flex; flex-direction: column; gap: 36px; }
@@ -561,9 +565,30 @@ body::before {
   from { opacity: 0; transform: translateY(16px); }
   to { opacity: 1; transform: translateY(0); }
 }
+/* Sans JS : animation unique au chargement (comportement historique).
+   Avec JS : l'element reste masque jusqu'a son entree dans le viewport. */
 .reveal { animation: fadeInUp 0.6s ease both; }
+.js .reveal {
+  animation: none;
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+.js .reveal.in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { animation: none; }
+  .js .reveal { opacity: 1; transform: none; transition: none; }
+}
+
+[hidden] { display: none !important; }
+.visually-hidden {
+  position: absolute;
+  width: 1px; height: 1px;
+  margin: -1px; padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .page-hero { padding: 64px 0 24px; text-align: center; }

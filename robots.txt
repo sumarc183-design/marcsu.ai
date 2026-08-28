@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://marcsu.ai/sitemap.xml
+Sitemap: https://sumarc183-design.github.io/marcsu.ai/sitemap.xml
