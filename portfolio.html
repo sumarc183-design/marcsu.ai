@@ -57,14 +57,14 @@
         <article class="project-card reveal" data-category="ml">
           <div class="project-thumb"><img decoding="async" src="images/fraudscope-ai.webp" alt="Rapport de risque FraudScope AI" loading="lazy" width="860" height="841"></div>
           <div class="project-body">
-            <span class="cat">ML · RAG · MLOps</span>
+            <span class="cat">GenAI · RAG · MLOps</span>
             <h3>FraudScope AI</h3>
             <div class="case-points">
-              <p><strong>Problème</strong> Prioriser des dossiers de fraude santé à analyser.</p>
-              <p><strong>Solution</strong> Scoring XGBoost, retrieval réglementaire, agent outillé et rapport PDF.</p>
-              <p><strong>Preuve</strong> Tests, benchmark modèles, MLflow SQLite et démonstration offline.</p>
+              <p><strong>Problème</strong> Prioriser des dossiers de fraude santé et expliquer les scores de risque détectés.</p>
+              <p><strong>Solution</strong> Agent LangGraph (scoring XGBoost + RAG réglementaire + LLM) et rapport d'investigation structuré.</p>
+              <p><strong>Preuve</strong> Tests, comparaison modèles (XGBoost/RF/Logit), MLflow, Langfuse et démo offline sans clé API.</p>
             </div>
-            <div class="tag-list"><span class="tag">XGBoost</span><span class="tag">MLflow</span><span class="tag">LangGraph</span></div>
+            <div class="tag-list"><span class="tag">LangGraph</span><span class="tag">Claude API</span><span class="tag">MLflow</span></div>
             <div class="project-actions"><a href="https://github.com/sumarc183-design/fraudscope-ai" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-1.html" class="project-link muted">Note technique →</a></div>
           </div>
         </article>
@@ -75,9 +75,9 @@
             <span class="cat">Open data · Recherche</span>
             <h3>GovProcure AI</h3>
             <div class="case-points">
-              <p><strong>Problème</strong> Explorer un très grand volume de marchés publics hétérogènes.</p>
-              <p><strong>Solution</strong> Pipeline qualité, détection d'anomalies et recherche hybride dense/lexicale.</p>
-              <p><strong>Preuve</strong> 3,14 M de lignes DECP, dashboard, tests et documentation des limites.</p>
+              <p><strong>Problème</strong> Explorer un très grand volume de marchés publics hétérogènes et détecter les anomalies.</p>
+              <p><strong>Solution</strong> Pipeline qualité (64 K anomalies détectées), détection d'anomalies hybride (Isolation Forest + LOF) et recherche hybride (dense + BM25).</p>
+              <p><strong>Preuve</strong> 3,14 M DECP, 112 tests, dashboard interactif, 2 bugs méthodologiques corrigés et limite documentée.</p>
             </div>
             <div class="tag-list"><span class="tag">Pandas</span><span class="tag">FAISS</span><span class="tag">Streamlit</span></div>
             <div class="project-actions"><a href="https://github.com/sumarc183-design/govprocure-ai" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-3.html" class="project-link muted">Note technique →</a></div>
@@ -90,9 +90,9 @@
             <span class="cat">Deep learning · NLP</span>
             <h3>Deep Learning NLP Journey</h3>
             <div class="case-points">
-              <p><strong>Problème</strong> Comprendre et comparer les briques NLP modernes de bout en bout.</p>
-              <p><strong>Solution</strong> Parcours NumPy, PyTorch, LSTM, attention, CamemBERT et RAG local.</p>
-              <p><strong>Preuve</strong> Évaluations reproductibles, métriques RAG et interface offline sans clé API.</p>
+              <p><strong>Problème</strong> Comprendre et comparer les briques NLP modernes : de NumPy jusqu'à RAG, de bout en bout.</p>
+              <p><strong>Solution</strong> 4 phases pédagogiques (NumPy, PyTorch, attention/Transformers, RAG) + interface Streamlit offline avec corpus embarqué.</p>
+              <p><strong>Preuve</strong> Tests, évaluations annotées (Precision@K, MRR), interface sans clé API et métriques RAG reproductibles.</p>
             </div>
             <div class="tag-list"><span class="tag">PyTorch</span><span class="tag">CamemBERT</span><span class="tag">FAISS</span></div>
             <div class="project-actions"><a href="https://github.com/sumarc183-design/deep-learning-nlp-journey" class="project-link" target="_blank" rel="noopener noreferrer">Code source →</a><a href="blog-post-2.html" class="project-link muted">Note technique →</a></div>
@@ -141,6 +141,32 @@
             </div>
             <div class="tag-list"><span class="tag">Monte Carlo</span><span class="tag">Graphes</span><span class="tag">LaTeX</span></div>
             <div class="project-actions"><a href="https://github.com/sumarc183-design/portfolio-projects/tree/main/percolation_project" class="project-link" target="_blank" rel="noopener noreferrer">Voir le projet →</a></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data">
+          <div class="project-body">
+            <span class="cat">Stage · MLOps · Scoring</span>
+            <h3>Fraude optique — Lentilles & lunettes</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Déployer des modèles de détection de fraude assurance santé reproductibles en production API.</p>
+              <p><strong>Solution</strong> Pipeline sklearn embarqué dans MLflow, préparation des données couplée au modèle, évaluation 80/20.</p>
+              <p><strong>Preuve</strong> Modèles entraînés et loggés, documentation refonte déploiement, tests API et comparaison batch.</p>
+            </div>
+            <div class="tag-list"><span class="tag">Sklearn</span><span class="tag">MLflow</span><span class="tag">Dataiku DSS</span></div>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="data">
+          <div class="project-body">
+            <span class="cat">Stage · MLOps · Monitoring</span>
+            <h3>Surveillance des modèles — Drift & qualité</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Détecter chaque semaine dégradation données, indisponibilités d'enrichissements et dérives de distribution.</p>
+              <p><strong>Solution</strong> Pipeline Dataiku : qualité, KS-test, PSI/TVD drift, rapports Evidently HTML automatisés.</p>
+              <p><strong>Preuve</strong> 6 recettes surveillant logs API, scores et variables, seuils calibrés et alertes par canal/produit.</p>
+            </div>
+            <div class="tag-list"><span class="tag">Dataiku DSS</span><span class="tag">Evidently</span><span class="tag">SciPy</span></div>
           </div>
         </article>
       </div>
