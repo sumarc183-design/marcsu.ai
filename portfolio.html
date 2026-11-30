@@ -48,12 +48,69 @@
     <div class="container">
       <div class="filter-bar reveal in" role="group" aria-label="Filtrer les projets">
         <button class="filter-btn active" data-filter="all" aria-pressed="true">Tous</button>
+        <button class="filter-btn" data-filter="alternance" aria-pressed="false">Alternance</button>
         <button class="filter-btn" data-filter="ml" aria-pressed="false">ML &amp; IA</button>
         <button class="filter-btn" data-filter="data" aria-pressed="false">Data</button>
         <button class="filter-btn" data-filter="math" aria-pressed="false">Maths &amp; finance</button>
       </div>
       <p id="filter-status" class="visually-hidden" role="status" aria-live="polite"></p>
       <div class="grid grid-3">
+        <article class="project-card reveal" data-category="alternance">
+          <div class="project-body">
+            <span class="cat">Alternance · Imagerie médicale</span>
+            <h3>Visual Health</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Dépister des maladies de la rétine et de la peau sans sur-promettre hors de la base d'entraînement.</p>
+              <p><strong>Solution</strong> Modèles de fondation figés (RETFound, RETFound-Green, PanDerm) avec têtes linéaires, contrôle qualité, seuils par maladie et cartes d'occlusion.</p>
+              <p><strong>Preuve</strong> Mélanome AUROC 0,947 sur une base externe, rétinopathie repérée à 83–96 % sur 3 bases jamais vues, plans fixés avant calcul, relecture d'un dermatologue.</p>
+            </div>
+            <div class="tag-list"><span class="tag">PyTorch</span><span class="tag">RETFound</span><span class="tag">PanDerm</span></div>
+            <p class="project-note">Depuis novembre 2026 · code non public · pas un dispositif médical · v1.3.0</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="alternance">
+          <div class="project-body">
+            <span class="cat">Alternance · Sommeil</span>
+            <h3>SleepFM &amp; OSF</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Savoir si deux modèles de fondation du sommeil tiennent sur des cohortes qu'ils n'ont jamais vues.</p>
+              <p><strong>Solution</strong> Sondes sur embeddings figés pour la stadification et l'apnée (IAH ≥ 15), sur 5 cohortes dont MESA et SHHS-1.</p>
+              <p><strong>Preuve</strong> Gain de κ +0,094 confirmé en passage unique sur 494 sujets, 2 056 nuits MESA, échecs publiés comme les succès.</p>
+            </div>
+            <div class="tag-list"><span class="tag">PyTorch</span><span class="tag">scikit-learn</span><span class="tag">NSRR</span></div>
+            <p class="project-note">Depuis novembre 2026 · code non public · v0.3.0</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-body">
+            <span class="cat">Projet personnel · IA vocale</span>
+            <h3>Jarvis — assistant vocal local</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Parler à un assistant comme en mode vocal, sans latence pénible et sans tout envoyer en ligne.</p>
+              <p><strong>Solution</strong> Mot-clé openWakeWord, transcription faster-whisper sur CPU, ChatGPT avec Claude puis Ollama en secours, voix naturelle.</p>
+              <p><strong>Preuve</strong> Premiers mots en environ 2 s grâce à une session gardée ouverte et une lecture phrase par phrase ; tests pytest.</p>
+            </div>
+            <div class="tag-list"><span class="tag">Whisper</span><span class="tag">Codex</span><span class="tag">Ollama</span></div>
+            <p class="project-note">Code non public · novembre 2026</p>
+          </div>
+        </article>
+
+        <article class="project-card reveal" data-category="ml">
+          <div class="project-body">
+            <span class="cat">Projet personnel · Agents IA</span>
+            <h3>Second brain</h3>
+            <div class="case-points">
+              <p><strong>Problème</strong> Donner à un agent IA une mémoire de travail fiable d'une session à l'autre.</p>
+              <p><strong>Solution</strong> Coffre Obsidian piloté par Claude Code : règles, procédures suivies étape par étape, notes du jour.</p>
+              <p><strong>Preuve</strong> Note du jour créée automatiquement à partir des commits et tableau de bord HTML régénéré chaque matin.</p>
+            </div>
+            <div class="tag-list"><span class="tag">Claude Code</span><span class="tag">Obsidian</span><span class="tag">Python</span></div>
+            <p class="project-note">Code non public · novembre 2026</p>
+          </div>
+        </article>
+
         <article class="project-card reveal" data-category="ml">
           <div class="project-thumb"><img decoding="async" src="images/fraudscope-ai.webp" alt="Rapport de risque FraudScope AI" loading="lazy" width="860" height="841"></div>
           <div class="project-body">

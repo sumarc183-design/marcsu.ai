@@ -439,6 +439,7 @@ body::before {
 .project-body { padding: 22px; }
 .project-body .cat { font-family: var(--mono); font-size: 0.75rem; color: var(--accent); text-transform: uppercase; letter-spacing: 0.06em; }
 .project-body h3 { margin: 8px 0 6px; font-size: 1.1rem; }
+.project-note { margin: 14px 0 0; font-family: var(--mono); font-size: 0.72rem; color: var(--text-muted); }
 .project-link { display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--accent); margin-top: 14px; }
 .case-points {
   display: grid;
